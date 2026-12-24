@@ -1,0 +1,70 @@
+# BSD make entry point. GNU make users can use the regular Makefile.
+CC?=cc
+AR?=ar
+SH?=sh
+CFLAGS?=-O2
+CPPFLAGS?=
+LDLIBS?=-lm
+
+.PHONY: all optimized optimized-lakeside bench-profile test test-core test-public test-output test-addons test-oom output bundle engine test-bundle \
+        example render-full lakeside render-lakeside render-lakeside-gif clean help
+
+all:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh all
+
+optimized:
+	@CC='${CC}' AR='${AR}' CFLAGS='-O3' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh all
+
+bench-profile:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh bench-profile
+
+optimized-lakeside:
+	@CC='${CC}' AR='${AR}' CFLAGS='-O3' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh lakeside
+
+test:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test
+
+test-core:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-core
+
+test-public:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-public
+
+test-output:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-output
+
+test-addons:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-addons
+
+test-oom:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-oom
+
+output:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh output
+
+bundle engine:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh bundle
+
+test-bundle:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh test-bundle
+
+example:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh example
+
+render-full:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh render-full
+
+lakeside:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh lakeside
+
+render-lakeside:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh render-lakeside
+
+render-lakeside-gif:
+	@CC='${CC}' AR='${AR}' CFLAGS='${CFLAGS}' CPPFLAGS='${CPPFLAGS}' LDLIBS='${LDLIBS}' ${SH} tools/build.sh render-lakeside-gif
+
+clean:
+	@${SH} tools/build.sh clean
+
+help:
+	@${SH} tools/build.sh help

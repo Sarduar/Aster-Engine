@@ -1,0 +1,73 @@
+Aster Engine Non-Commercial Research Licence v1.0
+=================================================
+
+Copyright (c) 2026 Sarduar.
+All rights reserved.
+
+1. Permission for non-commercial use
+
+The copyright holder grants permission to any person to use, copy, study,
+modify and redistribute this software and modified versions for personal,
+educational and research purposes, provided that the use is non-commercial
+and this licence and the copyright notice are included with all copies or
+substantial portions of the software.
+
+Non-commercial use means use that is not primarily intended for or directed
+towards commercial advantage or monetary compensation. Use in a commercial
+product, service, paid project or business activity is not permitted without
+prior written permission from the copyright holder.
+
+2. Commercial use
+
+Commercial use, including commercial distribution, sale, use in a paid
+product or service, or use to provide a paid service, requires the copyright
+holder's prior written permission. No commercial rights are granted by this
+licence.
+
+3. AI model training restriction
+
+You must not use this software, in whole or in part, as training or
+fine-tuning data for an artificial intelligence or machine-learning model.
+This restriction also applies to preparing or supplying copies or datasets
+for that purpose.
+
+This restriction does not prohibit using AI systems to read, explain,
+review, analyse, debug or help develop software based on this code, provided
+that the code is not used as training or fine-tuning data.
+
+4. Redistribution
+
+You may redistribute the unmodified software or your modifications for
+non-commercial purposes only. You must include this licence and retain the
+copyright notice. You must clearly mark modified files and state that you
+have changed them. You may not claim that the copyright holder endorses your
+modified version.
+
+5. No additional rights
+
+This licence does not grant permission to use the copyright holder's name,
+trademarks or other branding. No patent licence is granted.
+
+6. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE SOFTWARE OR ITS USE.
+
+7. Termination
+
+Your permission under this licence ends automatically if you fail to comply
+with its terms. Upon termination, you must stop using and distributing the
+software unless the copyright holder gives you written permission to do so.
+
+8. Future licensing
+
+The copyright holder may offer this software under additional or different
+licence terms in the future. This licence remains applicable to copies
+received under its terms unless the copyright holder expressly states
+otherwise in writing.
+
+For permission to use this software commercially, contact the copyright
+holder and obtain written approval before use.
